@@ -1,0 +1,45 @@
+# Dataset – do NOT commit raw Excel files
+data/raw/*.xlsx
+data/raw/*.csv
+data/raw/*.zip
+
+# Generated outputs
+results/figures/*.png
+results/figures/*.pdf
+results/*.csv
+results/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
